@@ -3,9 +3,9 @@
 **Curso:** 2026/2027  
 
 **Integrantes del grupo:**
-* **Integrante 1 (Usuarios y Socios):** [Alejandro] — GitHub: `@[usuario1]`
-* **Integrante 2 (Catálogo):** [Thiago] — GitHub: `@[usuario2]`
-* **Integrante 3 (Préstamos):** [Khaled] — GitHub: `@[usuario3]`
+* **Integrante 1 (Usuarios y Socios):** [Alejandro] — GitHub: `@[AlejandroRobledillo]`
+* **Integrante 2 (Catálogo):** [Thiago] — GitHub: `@[thiiago-de]`
+* **Integrante 3 (Préstamos):** [Khaled] — GitHub: `@[kk249542]`
 
 **Repositorio del proyecto:** https://github.com/AlejandroRobledillo/Biblioteca-Intermodular.git  
 
